@@ -1,4 +1,4 @@
-**Team Meeting 9.15**
+# **Team Meeting 9.15**
 
 _WHEN:_ Friday, September 15th @ 5:30pm
 _PURPOSE:_ Setup Meeting Logs and complete Part 1: The Project Plan
@@ -9,7 +9,7 @@ We figured out how to create meeting logs and pages in GitHub to document our me
 We worked on completing Part 1: The Project Plan (3-5).
 
 Also decided on the detailed responsibilities for each role. 
-Project Administrator: Sophia Jacob
+# Project Administrator: Sophia Jacob
 Responsible For:
 - Setting up and managing team meetings.
 - Ensuring that project deliverables are submitted in a timely manner and deadlines are met.
