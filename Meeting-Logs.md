@@ -9,21 +9,21 @@ We figured out how to create meeting logs and pages in GitHub to document our me
 We worked on completing Part 1: The Project Plan (3-5).
 
 Also decided on the detailed responsibilities for each role. 
-# Project Administrator: Sophia Jacob
+### Project Administrator: Sophia Jacob
 Responsible For:
 - Setting up and managing team meetings.
 - Ensuring that project deliverables are submitted in a timely manner and deadlines are met.
 - Create a planned agenda for meetings that adhere to the guidelines of the project.
 - Collaborate with other team members for completing project artifacts/deliverables, such as the development of the Arithmetic Parser code.
 - Streamline communication between the TA, Professor, and team members. Main point of contact.
-Quality Assurance Engineer: Kusuma Murthy
+### Quality Assurance Engineer: Kusuma Murthy
 Responsible For:
 - Identifying and setting requirements according to the requirements document.
 - Establishing project features and attributes.
 - Making sure system requirements are met.
 - Work with the Scrum Master to ensure that the team is within the scope of the requirements established.
 - Collaborating with other team members to help meet project artifact/deliverable deadlines.
-Configuration Management Engineer: Nimra Syed
+### Configuration Management Engineer: Nimra Syed
 Responsible For:
 - Test base cases and unique cases of the project.
 - Unit Testing
@@ -31,7 +31,7 @@ Responsible For:
 - Reporting technical issues and identifying bugs in code.
 - Deciding which software application/tools are necessary for the team’s development process.
 - Work with the QA to ensure software decisions align with project requirements
-Scrum Master: Navya Nittala
+### Scrum Master: Navya Nittala
 Responsible For:
 - Taking and posting notes for each meeting.
 - Organize team member availability to ensure attendance at meetings.
@@ -39,13 +39,20 @@ Responsible For:
 - Identify and report possible improvements on the project.
 - Assist the Software Developer to produce and structure the program.  
 - Resolve any team conflicts.
-Software Developer: Reeny Huang
+### Software Developer: Reeny Huang
 Responsible For:
 - Review requirements and structure the program.
 - Produce clean, efficient code based on specifications.
 - Integrate software components and third-party programs.
 - Verify and deploy programs and systems.
 - Troubleshoot, debug and upgrade existing software.
+### User Experience Designer: Anna Lin
+Responsible For:
+- Guaranteeing that the program output is well-formatted and readable.
+- Looks for and notes all base cases and unique cases to the project.
+- Testing the user software and ensuring there is no vulnerabilities present in the software
+- Responsible for working with the Configuration Manager to create a solution for the vulnerabilities.
+- Ensures overall project deliverables have organized and well-formatted content.
 
 We decided on the company name. 
 COMPANY NAME: 
@@ -59,7 +66,7 @@ Everyone: Push "Hello World" to the git repository before next meeting
 
 NEXT MEETING: Friday, September 22nd @ 5pm 
 
-**Team Meeting 9.13**
+# **Team Meeting 9.13**
 
 _WHEN_:_ Wednesday, September 13th @ 4:30pm 
 _PURPOSE:_ Second team meeting, start working on Project Plan
@@ -69,7 +76,7 @@ We started working on part one of the project, the project plan. We completed th
 
 NEXT MEETING: Friday, September 15th @ 5:30pm
 
-**Team Meeting 9.08**
+# **Team Meeting 9.08**
 
 _WHEN:_ Friday, September 8th @ 5pm
 _PURPOSE:_ First team meeting, set up GitHub Repository
