@@ -68,7 +68,7 @@ NEXT MEETING: Friday, September 22nd @ 5pm
 
 # **Team Meeting 9.13**
 
-_WHEN_:_ Wednesday, September 13th @ 4:30pm 
+_WHEN_: Wednesday, September 13th @ 4:30pm 
 _PURPOSE:_ Second team meeting, start working on Project Plan
 _ATTENDANCE:_ Navya Nittala, Sophia Jacob, Kusuma Murthy, Anna Lin, Reeny Huang, Nimra Syed (virtually)
 
