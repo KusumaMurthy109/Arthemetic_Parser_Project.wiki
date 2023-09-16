@@ -1,6 +1,6 @@
 **Team Meeting 9.15**
 
-_WHEN: _Friday, September 15th @ 5:30pm
+_WHEN:_ Friday, September 15th @ 5:30pm
 _PURPOSE:_ Setup Meeting Logs and complete Part 1: The Project Plan
 _ATTENDANCE:_ Navya Nittala, Sophia Jacob, Kusuma Murthy, Anna Lin, Reeny Huang
 
