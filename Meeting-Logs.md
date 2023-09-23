@@ -1,3 +1,15 @@
+# **Team Meeting 9.22 **
+_WHEN:_ Friday, September 22nd @ 8pm 
+_PURPOSE:_ Finalize Project Plan and submit.
+_ATTENDANCE:_ Navya Nittala, Sophia Jacob, Kusuma Murthy, Anna Lin, Reeny Huang, Nimra Syed
+
+Nimra asked Professor Saiedian for some clarification on some questions we had, so we went over his advice and made changed accordingly. 
+We finalized our Project Plan by editing out blue text, deleting brackets, proof reading for submission. 
+We posted it onto our GitHub Repo. 
+Sophia submitted the link to the assignment in Canvas. 
+
+NEXT MEETING: September 29th @ 5:00PM
+
 # **Team Meeting 9.15**
 
 _WHEN:_ Friday, September 15th @ 5:30pm
