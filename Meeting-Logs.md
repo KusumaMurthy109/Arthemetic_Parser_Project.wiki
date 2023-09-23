@@ -1,4 +1,4 @@
-# **Team Meeting 9.22 **
+# **Team Meeting 9.22**
 _WHEN:_ Friday, September 22nd @ 8pm 
 _PURPOSE:_ Finalize Project Plan and submit.
 _ATTENDANCE:_ Navya Nittala, Sophia Jacob, Kusuma Murthy, Anna Lin, Reeny Huang, Nimra Syed
