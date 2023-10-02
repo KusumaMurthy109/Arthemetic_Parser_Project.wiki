@@ -1,3 +1,10 @@
+# **Team Meeting 9.29**
+_WHEN:_ Friday, September 29th @ 4:30pm 
+_PURPOSE:_ Complete extra credit quiz
+_ATTENDANCE:_ Navya Nittala, Sophia Jacob, Kusuma Murthy, Anna Lin, Reeny Huang, Nimra Syed
+
+We worked together to complete the extra credit quiz. 
+
 # **Team Meeting 9.22**
 _WHEN:_ Friday, September 22nd @ 8pm 
 _PURPOSE:_ Finalize Project Plan and submit.
