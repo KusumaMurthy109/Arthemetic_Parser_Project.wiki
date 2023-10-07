@@ -1,3 +1,17 @@
+# **Team Meeting 10.07**
+_WHEN:_ Saturday, October 7th @ 2pm 
+_PURPOSE:_ Begin Part 2: Software Requirements Specifications document 
+_ATTENDANCE:_ Navya Nittala, Sophia Jacob, Kusuma Murthy, Anna Lin, Reeny Huang, Nimra Syed
+
+We completed the Software Requirements Specifications document and created a list of questions that we had to for Sophia to ask Professor Saiedian. 
+
+Tasks:
+Anna: Organize document
+Sophia: Clarify questions w/ professor
+
+NEXT MEETING: Friday, October 13th @ 4PM 
+- Navya and Kusuma will be out of town. 
+ 
 # **Team Meeting 9.29**
 _WHEN:_ Friday, September 29th @ 4:30pm 
 _PURPOSE:_ Complete extra credit quiz
