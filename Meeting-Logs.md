@@ -1,5 +1,5 @@
 # **Team Meeting 10.13**
--WHEN:_ Friday, October 13th @ 5:30pm
+_WHEN:_ Friday, October 13th @ 5:30pm
 _PURPOSE:_ Finish Part 2: Software Requirements Specifications document
 _ATTENDANCE:_ Sophia Jacobs, Anna Lin, Reeny Huang, Nimra Syed
 
