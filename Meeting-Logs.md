@@ -1,3 +1,10 @@
+# **Team Meeting 10.13**
+-WHEN:_ Friday, October 13th @ 5:30pm
+_PURPOSE:_ Finish Part 2: Software Requirements Specifications document
+_ATTENDANCE:_ Sophia Jacobs, Anna Lin, Reeny Huang, Nimra Syed
+
+We revised the Software Requirements Specifications section on "Classifications of Functional Requirements" and cleaned up the formatting.
+
 # **Team Meeting 10.07**
 _WHEN:_ Saturday, October 7th @ 2pm 
 _PURPOSE:_ Begin Part 2: Software Requirements Specifications document 
