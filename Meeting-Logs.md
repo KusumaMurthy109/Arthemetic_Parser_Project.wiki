@@ -1,3 +1,11 @@
+# **Team Meeting 11.03**
+_WHEN:_ Friday, November 3rd @ 7:00pm
+_PURPOSE:_ Finish Part 3: Software Architecture document
+_ATTENDANCE:_ Sophia Jacobs, Anna Lin, Reeny Huang, Nimra Syed, Navya Nittala
+
+We completed part 3 of the project, the Software Architecture document. 
+We decided to pursue a Layered architectural style for our program. 
+
 # **Team Meeting 10.13**
 _WHEN:_ Friday, October 13th @ 5:30pm
 _PURPOSE:_ Finish Part 2: Software Requirements Specifications document
