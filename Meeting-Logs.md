@@ -1,7 +1,35 @@
+# **Team Meeting 11.10**
+_WHEN:_ Saturday, November 11th @ 2:30pm
+_PURPOSE:_ Continue Coding Evaluate and Tokenizer Modules
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Nimra Syed, Navya Nittala, Kusuma Murthy
+
+We met on Discord and split into our two groups to continue working on the Evaluate and Tokenizer modules. 
+The Evaluate group worked on the evaluate.h evaluate.cpp, and MakeFile programs. The Evaluate class file contains methods to check if a string is an operator (isOperator), determine the precedence of an operator (getPrecedence), evaluate an expression (evaluateExpression), and handle the remaining operations (evaluateRemaining). The methods are implemented, with the main logic in evaluateExpression. The algorithm uses two stacks (operands and operators) to process the expression and calculate the result. It handles operators with different precedences and parentheses. Several test cases were also created using the Evaluate class to ensure correct functionality. The current version of evaluate.cpp and evaluate.h were uploaded to GitHub.
+The Tokenizer group completed the main which takes in the input, created a new tokenizer.h file which created a class template, and a tokenizer.cpp file which iterates through the user input and stores it into a vector. Currently, the issue of, for example, 10 being considered as ‘1’, and ‘0’ instead of ‘10’ is being addressed. Right now the program works according to the fact that there is good user input which has spaces in between numbers. 
+
+Based on the current functionality of both the Evaluate and Tokenizer modules we decided that the parser module needs to 
+1. Check if valid input (no divide by 0 or off parenthesis)
+2. Take out unnecessary signs because evaluate class cannot handle that such as: +(-2) should become (-2) before it goes to evaluate class and -(+1) should become (-1) before it goes to evaluate class
+
+# **Team Meeting 11.10**
+_WHEN:_ Friday, November 10th @ 5pm
+_PURPOSE:_ Finalize Part 3: Software Architecture document
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Nimra Syed, Navya Nittala, Kusuma Murthy
+
+We reviewed and made final changed on the Software Architecture document according to TA guidance. Sophia committed the document to GitHub and submitted it. 
+
+# **Team Meeting 11.08**
+_WHEN:_ Wednesday, November 8th @ 4pm
+_PURPOSE:_ Begin Coding 
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Reeny Huang, Nimra Syed, Navya Nittala, Kusuma Murthy
+
+We split into two groups to work on the Evaluate module (Sophia, Navya, and Anna) and Tokenizer module (Kusuma, Nimra, and Reeny). 
+We used Live Share to collaborate on Visual Studio Code. 
+
 # **Team Meeting 11.03**
 _WHEN:_ Friday, November 3rd @ 7:00pm
 _PURPOSE:_ Finish Part 3: Software Architecture document
-_ATTENDANCE:_ Sophia Jacobs, Anna Lin, Reeny Huang, Nimra Syed, Navya Nittala
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Reeny Huang, Nimra Syed, Navya Nittala
 
 We completed part 3 of the project, the Software Architecture document. 
 We decided to pursue a Layered architectural style for our program. 
@@ -9,7 +37,7 @@ We decided to pursue a Layered architectural style for our program.
 # **Team Meeting 10.13**
 _WHEN:_ Friday, October 13th @ 5:30pm
 _PURPOSE:_ Finish Part 2: Software Requirements Specifications document
-_ATTENDANCE:_ Sophia Jacobs, Anna Lin, Reeny Huang, Nimra Syed
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Reeny Huang, Nimra Syed
 
 We revised the Software Requirements Specifications section on "Classifications of Functional Requirements" and cleaned up the formatting.
 
