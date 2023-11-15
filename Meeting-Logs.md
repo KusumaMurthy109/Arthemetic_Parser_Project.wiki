@@ -1,5 +1,5 @@
 # **Team Meeting 11.15**
-_WHEN:_ Saturday, November 15th @ 4pm
+_WHEN:_ Wednesday, November 15th @ 4pm
 _PURPOSE:_ Begin Brainstorming and Coding Parser Module
 _ATTENDANCE:_ Sophia Jacob, Anna Lin, Nimra Syed, Navya Nittala, Kusuma Murthy, Reeny Huang
 
