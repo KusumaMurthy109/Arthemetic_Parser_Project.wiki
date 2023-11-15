@@ -1,3 +1,10 @@
+# **Team Meeting 11.15**
+_WHEN:_ Saturday, November 15th @ 4pm
+_PURPOSE:_ Begin Brainstorming and Coding Parser Module
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Nimra Syed, Navya Nittala, Kusuma Murthy, Reeny Huang
+
+We completed the Evaluate and Tokenizer classes and allowed so that the Main class calls to the Tokens class and it gives a vector that Evaluate class evaluates. We did some test cases and the user needs to input their expression and it gives the output. During this meeting we brainstormed ideas and started working on the Parser module. Everyone downloaded the "Prettier" extension on Visual Studio Code to ensure that we have the formatting and style throughout the project. We also talked about the requirements of our code based on the document the Professor has on Canvas and finally our schedule for the next 2 weeks. We also created a list of questions to get answered from this discussion. 
+
 # **Team Meeting 11.10**
 _WHEN:_ Saturday, November 11th @ 2:30pm
 _PURPOSE:_ Continue Coding Evaluate and Tokenizer Modules
@@ -107,7 +114,7 @@ Responsible For:
 - Reporting technical issues and identifying bugs in code.
 - Deciding which software application/tools are necessary for the team’s development process.
 - Work with the QA to ensure software decisions align with project requirements
-### Scrum Master: Navya Nittala
+#### Scrum Master: Navya Nittala
 Responsible For:
 - Taking and posting notes for each meeting.
 - Organize team member availability to ensure attendance at meetings.
