@@ -92,21 +92,21 @@ We figured out how to create meeting logs and pages in GitHub to document our me
 We worked on completing Part 1: The Project Plan (3-5).
 
 Also decided on the detailed responsibilities for each role. 
-### Project Administrator: Sophia Jacob
+#### Project Administrator: Sophia Jacob
 Responsible For:
 - Setting up and managing team meetings.
 - Ensuring that project deliverables are submitted in a timely manner and deadlines are met.
 - Create a planned agenda for meetings that adhere to the guidelines of the project.
 - Collaborate with other team members for completing project artifacts/deliverables, such as the development of the Arithmetic Parser code.
 - Streamline communication between the TA, Professor, and team members. Main point of contact.
-### Quality Assurance Engineer: Kusuma Murthy
+#### Quality Assurance Engineer: Kusuma Murthy
 Responsible For:
 - Identifying and setting requirements according to the requirements document.
 - Establishing project features and attributes.
 - Making sure system requirements are met.
 - Work with the Scrum Master to ensure that the team is within the scope of the requirements established.
 - Collaborating with other team members to help meet project artifact/deliverable deadlines.
-### Configuration Management Engineer: Nimra Syed
+#### Configuration Management Engineer: Nimra Syed
 Responsible For:
 - Test base cases and unique cases of the project.
 - Unit Testing
@@ -122,14 +122,14 @@ Responsible For:
 - Identify and report possible improvements on the project.
 - Assist the Software Developer to produce and structure the program.  
 - Resolve any team conflicts.
-### Software Developer: Reeny Huang
+#### Software Developer: Reeny Huang
 Responsible For:
 - Review requirements and structure the program.
 - Produce clean, efficient code based on specifications.
 - Integrate software components and third-party programs.
 - Verify and deploy programs and systems.
 - Troubleshoot, debug and upgrade existing software.
-### User Experience Designer: Anna Lin
+#### User Experience Designer: Anna Lin
 Responsible For:
 - Guaranteeing that the program output is well-formatted and readable.
 - Looks for and notes all base cases and unique cases to the project.
