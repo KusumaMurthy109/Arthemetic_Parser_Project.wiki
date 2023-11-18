@@ -1,3 +1,11 @@
+# **Team Meeting 11.18**
+_WHEN:_ Saturday, November 18th @ 4pm
+_PURPOSE:_ Work on Error handling and integration with parser module 
+_ATTENDANCE:_ Sophia Jacob, Anna Lin, Nimra Syed, Navya Nittala, Kusuma Murthy, Reeny Huang
+
+We met on Discord and split into our two groups to work on the Error class and parser. The Parser group worked on the error handling for division by 0. There was discussion about moving division by 0 to the evaluate class after discussion with the TA, however this was decided to be the last resort. Additionally, another iterating for loop needs to be added to check if it hits a second number. They also worked on the sequence of characters to ensure good input. The error class group worked on the error handling module and worked on fixing the integration between the parser class and error handling. There was discussion on how to structure it. 
+
+
 # **Team Meeting 11.15**
 _WHEN:_ Wednesday, November 15th @ 4pm
 _PURPOSE:_ Begin Brainstorming and Coding Parser Module
