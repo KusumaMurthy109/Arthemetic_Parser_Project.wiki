@@ -3,7 +3,7 @@ _WHEN:_ Friday, December 1st @ 6:30pm
 _PURPOSE:_ Finalize the Test Cases document and User Manual document for submission. 
 _ATTENDANCE:_ Sophia Jacob, Anna Lin, Nimra Syed, Navya Nittala, Kusuma Murthy, Reeny Huang
 
-We finalized the Test Cases document and User Manual document by proofreading, editing based on TA guidance, and removed blue text to prepare for submission. We also went back to Part 3: Software Architecture document to update its content based on how the software was programmed. 
+We finalized the Test Cases document and User Manual document by proofreading, editing content based on TA guidance, and removed blue text to prepare for submission. We also went back to Part 3: Software Architecture document to update its content based on how the software was programmed. 
 
 # **Team Meeting 11.29**
 _WHEN:_ Wednesday, November 29th @ 4:20pm
